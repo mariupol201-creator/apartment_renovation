@@ -1,0 +1,53 @@
+body{
+    background-image: url(image/дизайн_страницы.jpg);
+}
+
+div {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(237, 226, 211);
+  color: black;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border-bottom: 3px;
+  border-radius: 5px;  
+  box-shadow: 0 0 15px rgba(34, 34, 34, 0.8);
+}
+.wrap {
+  flex-basis: 160px; height: 80px;  
+  padding: 5px;
+  margin: 15px;
+  background-color: rgb(125, 125, 113) opacity 70%;
+  border-bottom: 3px;
+  border-radius: 5px;
+  text-align: center;
+  
+}
+
+.main_p{ 
+    margin: 50px;
+    padding: 40px;
+    background-color: rgb(168, 247, 247) ;
+    border-bottom: 3px;
+    border-radius: 5px; 
+    text-align:justify;  
+}
+
+.main_p1{
+  margin: 50px;
+  padding: 40px;
+  background-color: rgb(168, 247, 171) ;
+  border-bottom: 3px;
+  border-radius: 5px; 
+  text-align:justify;  
+}
+
+.main_p2{
+  margin: 50px;
+  padding: 40px;
+  background-color: rgb(176, 168, 247) ;
+  border-bottom: 3px;
+  border-radius: 5px; 
+  text-align:justify;  
+}
